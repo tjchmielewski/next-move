@@ -60,7 +60,7 @@ Solving this advances our strategy by:
 
 ## What good looks like, section by section
 
-**Problem.** Written about the user or the business, not about the feature. "Participants abandon enrollment at the contribution-rate step because the default options don't match how they think about money" is a problem. "We need a simpler enrollment flow" is a solution wearing a problem's clothes. If the ask arrived as a solution, work backwards to the problem it implies and mark the inference.
+**Problem.** Written about the user or the business, not about the feature. "Members call support after filing a claim because nothing tells them what happens next" is a problem. "We need a modern claims portal" is a solution wearing a problem's clothes. If the ask arrived as a solution, work backwards to the problem it implies and mark the inference.
 
 **Evidence.** Only what actually exists: data they mentioned, complaints they've heard, support tickets, a competitor move, a regulatory change. When there's nothing yet, say so in the bullet itself — "No funnel data reviewed yet; pull step-level drop-off from [analytics tool] before kickoff." A one-pager with honest evidence gaps gets funded more often than one with invented certainty, because the reader can tell.
 
@@ -94,7 +94,7 @@ Plausible readings:
 This one-pager is drafted against reading [N]. Confirm before kickoff.
 ```
 
-Two or three readings, ranked, with the top one driving the rest of the document. This block is the most valuable thing in the document: it turns "figure out what the CEO meant" from a private anxiety into a five-minute conversation. The next move is almost always "take this to the person who made the ask and get them to pick a reading."
+Two or three readings, ranked, with the top one driving the rest of the document. This block is the most valuable thing in the document: it turns "figure out what the exec meant" from a private anxiety into a five-minute conversation. The next move is almost always "take this to the person who made the ask and get them to pick a reading."
 
 ## Reconstruction mode — a roadmap item with no memory
 

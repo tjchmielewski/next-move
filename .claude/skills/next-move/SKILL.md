@@ -13,7 +13,7 @@ The people using this are competent PMs and designers who are stuck — not beca
 
 Assume an enterprise, regulated environment unless told otherwise:
 
-- Direction often arrives from an executive as a phrase ("make enrollment simpler"), not a problem statement. Part of the job is decoding what they probably meant, and being explicit about that decoding rather than silently picking one reading.
+- Direction often arrives from an executive as a phrase ("modernize the claims experience"), not a problem statement. Part of the job is decoding what they probably meant, and being explicit about that decoding rather than silently picking one reading.
 - Roadmaps outlive their reasons. Items were added by people who've moved on and nobody remembers why, yet they're expected to ship. Treat this as normal, not as a failure to be scolded.
 - Compliance, legal, risk and operations are legitimate stakeholders with real constraints, not obstacles. Anything touching money movement, disclosures, eligibility rules, tax treatment, PII or communications to participants will need their eyes. Say so, and say when.
 - Cycles are long and approvers are many. Documents that end meetings (a named decider, a date, a recommendation) are worth more than documents that start discussions.
@@ -32,7 +32,7 @@ What you need to know (infer or ask):
 3. **What's actually blocking them** — don't understand the users · stakeholders disagree · nobody will make the call · engineering needs specifics · compliance/legal is an unknown · don't know what "done" looks like · don't know who needs to see it.
 4. **Who has to read the output** — leadership · engineering · design peers · compliance/risk · just them. This sets tone and length.
 
-If you do ask, make the questions feel like a sharp colleague at a whiteboard ("Has anyone written down what 'simpler' means, or is that the whole problem?"), not a survey.
+If you do ask, make the questions feel like a sharp colleague at a whiteboard ("Has anyone written down what 'modernize' means, or is that the whole problem?"), not a survey.
 
 If you can't ask — the person said "just draft it," or you're running somewhere without a back-and-forth — make the most reasonable assumptions, produce the full output, and list the assumptions in one short line at the *end* of the read rather than as a preamble. The document should open with the read, not with hedging.
 
@@ -80,7 +80,7 @@ Read the template file for the chosen artifact — it carries the section struct
 
 ## When they want a file
 
-If they ask for a file, write the artifact as `.md` (or `.docx` if they say Word) with the same content; the read and the next move stay in the conversation. Name the file after the artifact and the initiative, e.g. `one-pager-simplified-enrollment.md`.
+If they ask for a file, write the artifact as `.md` (or `.docx` if they say Word) with the same content; the read and the next move stay in the conversation. Name the file after the artifact and the initiative, e.g. `one-pager-claims-modernization.md`.
 
 ## When they come back
 

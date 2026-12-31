@@ -51,7 +51,7 @@ ln -s "$(pwd)/.claude/skills/next-move" ~/.claude/skills/next-move
 
 ## Evals
 
-`.claude/skills/next-move/evals/evals.json` holds three scenarios (a CEO's fuzzy ask, a roadmap item with no memory, a design that needs routing). Run with and without the Skill; without it, Claude returns numbered-step advice — reasonable, and nothing you can paste. That gap is the reason this exists.
+`.claude/skills/next-move/evals/evals.json` holds three scenarios (an exec's fuzzy ask, a roadmap item with no memory, a design that needs routing). Run with and without the Skill; without it, Claude returns numbered-step advice — reasonable, and nothing you can paste. That gap is the reason this exists.
 
 ---
 
