@@ -4,9 +4,9 @@ import { intakeToMessage, MAX_SITUATION_CHARS, type Intake } from "@/lib/intake"
 import { checkRateLimit } from "@/lib/ratelimit";
 
 export const runtime = "nodejs";
-export const maxDuration = 120;
+export const maxDuration = 300;
 
-const MODEL = process.env.ANTHROPIC_MODEL ?? "claude-sonnet-4-5";
+const MODEL = process.env.ANTHROPIC_MODEL ?? "claude-sonnet-5-6";
 
 export async function POST(req: Request) {
   if (!process.env.ANTHROPIC_API_KEY) {
@@ -37,7 +37,8 @@ export async function POST(req: Request) {
   const client = new Anthropic();
   const stream = client.messages.stream({
     model: MODEL,
-    max_tokens: 4000,
+    // Thinking is always on for this model and counts toward max_tokens, so leave headroom.
+    max_tokens: 16000,
     system: METHOD_PROMPT,
     messages: [{ role: "user", content: intakeToMessage(intake) }],
   });
